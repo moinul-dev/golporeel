@@ -1,0 +1,4 @@
+# local QA screenshots and old backups — not part of the site
+qa/
+*.backup-*
+.DS_Store
