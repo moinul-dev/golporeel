@@ -1,0 +1,14 @@
+{
+  "name": "GolpoReel — গল্প লিখো, কার্টুন Reel বানাও",
+  "short_name": "GolpoReel",
+  "description": "ফোনেই বাংলা কার্টুন গল্প বানাও — গল্প লিখো, চরিত্র বেছে নাও, বাংলা ভয়েস আর সাবটাইটেলসহ Reel তৈরি করো।",
+  "lang": "bn",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFF7E8",
+  "theme_color": "#0E5F56",
+  "icons": [
+    { "src": "logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

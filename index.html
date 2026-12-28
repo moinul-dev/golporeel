@@ -18,6 +18,7 @@
 <meta name="theme-color" content="#0E5F56">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://golporeel.moinulstudio.xyz/">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GolpoReel — গল্প লিখো, কার্টুন Reel বানাও">
 <meta name="twitter:description" content="ফোনেই বাংলা কার্টুন গল্প বানানোর সহজ অ্যাপ। ফ্রিতে শুরু করো।">
@@ -55,7 +56,7 @@
       "@id": "https://golporeel.moinulstudio.xyz/#faq",
       "inLanguage": "bn",
       "mainEntity": [
-        { "@type": "Question", "name": "কীভাবে কিনব?", "acceptedAnswer": { "@type": "Answer", "text": "উপরে অর্ডারের জায়গায় বিকাশ নম্বর দেওয়া আছে। ওই নম্বরে Send Money করে ৪৯৯ টাকা পাঠাও, তারপর ফর্মটা পূরণ করে লেখাটা কপি করে আমাদের Facebook পেজে মেসেজ পাঠাও। আমরা দেখে তোমাকে Pro কোড পাঠিয়ে দেব। কোডটা ওয়েবসাইটে বসালেই Pro চালু।" } },
+        { "@type": "Question", "name": "কীভাবে কিনব?", "acceptedAnswer": { "@type": "Answer", "text": "নিচের অর্ডার ফর্মটা পূরণ করে তৈরি লেখাটা কপি করে আমাদের Facebook পেজে মেসেজ পাঠাও — পেমেন্টের নম্বর মেসেজেই দেওয়া হবে। ৪৯৯ টাকা পাঠানোর পর তোমাকে Pro কোড দেওয়া হবে, কোডটা ওয়েবসাইটে বসালেই Pro চালু।" } },
         { "@type": "Question", "name": "প্রতি মাসে কি টাকা লাগবে?", "acceptedAnswer": { "@type": "Answer", "text": "না। একবার ৪৯৯ টাকা দিলেই সারা জীবন Pro চলবে। সব নতুন আপডেটও ফ্রি পাবে।" } },
         { "@type": "Question", "name": "ভিডিওতে ভয়েস থাকবে তো?", "acceptedAnswer": { "@type": "Answer", "text": "হ্যাঁ। \"ভয়েসসহ ভিডিও নামাও\" বোতামে চাপ দিলে চরিত্রদের বাংলা ভয়েস (ছেলে চরিত্র ছেলের গলায়, মেয়ে চরিত্র মেয়ের গলায়), গান আর বড় লেখাসহ ভিডিও নামবে। প্রথমবার ভয়েসের ফাইল নামতে একটু সময় লাগবে, পরেরবার থেকে তাড়াতাড়ি হবে।" } },
         { "@type": "Question", "name": "ফোনে চলবে, নাকি কম্পিউটার লাগবে?", "acceptedAnswer": { "@type": "Answer", "text": "দুইটাতেই চলবে। কোনো অ্যাপ নামাতে হবে না — ব্রাউজারে ওয়েবসাইট খুললেই হবে। Chrome ব্রাউজারে সবচেয়ে ভালো চলবে।" } },
@@ -136,7 +137,7 @@ canvas{width:100%;height:100%;display:block}
 .tpl .emo{font-size:26px}
 .tpl b{display:block;margin:6px 0 3px;font-size:15.5px;color:var(--teal-dark);line-height:1.35}
 .tpl span{font-size:12.5px;color:var(--muted);line-height:1.45;display:block}
-.tpl .lock{color:var(--coral);font-weight:800}
+.tpl .lock{color:#C23B1E;font-weight:800}
 .scene-box{border:1.5px solid var(--line);border-radius:16px;padding:12px;margin-bottom:12px;background:#fff}
 .scene-head{display:flex;align-items:center;gap:8px;margin-bottom:10px;flex-wrap:wrap}
 .scene-head b{color:var(--teal-dark);font-size:15px}
@@ -283,7 +284,7 @@ textarea{min-height:118px}
 .hero-points span::before{counter-increment:point;content:counter(point,bengali) ". ";color:var(--coral);font-weight:800}
 .card{background:var(--paper);border:2px solid var(--line);border-radius:10px;box-shadow:var(--shadow);position:relative}
 .card h3{font-family:"Noto Serif Bengali","Baloo Da 2",serif;font-weight:900;font-size:21px}
-.chap{display:block;font-family:"Hind Siliguri",sans-serif;font-size:11.5px;font-weight:800;letter-spacing:2.2px;color:var(--coral);margin-bottom:3px}
+.chap{display:block;font-family:"Hind Siliguri",sans-serif;font-size:11.5px;font-weight:800;letter-spacing:2.2px;color:#C23B1E;margin-bottom:3px}
 .stage{border:3px solid var(--teal-dark);border-radius:8px;box-shadow:7px 8px 0 rgba(14,95,86,.16)}
 .play-btn{background:var(--marigold);color:#4A2E00;box-shadow:3px 3px 0 var(--teal-dark);border:2px solid var(--teal-dark)}
 .icon-btn{border:2px solid var(--line);border-radius:8px}
@@ -334,6 +335,7 @@ html[data-theme="dark"] .mini-btn{background:#182B25;color:#F2E8CF}
 .chap--2{color:var(--teal)}.chap--3{color:#9A6206}.chap--4{color:var(--teal)}.chap--5{color:#9A6206}
 .btn-teal-b{box-shadow:4px 4px 0 #9A6206}.btn-teal-c{background:var(--teal-dark)}
 @media(max-width:520px){.brand p{white-space:nowrap;font-size:11px}.brand h1{font-size:20px}.logo{width:38px;height:38px}.plan-tag{padding:6px 8px;font-size:11px}.theme-toggle{padding:0 10px;height:36px}.topbar-in{gap:8px;padding:9px 12px}}
+html[data-theme="dark"] .chap,html[data-theme="dark"] .tpl .lock{color:#FF9A7A}
 </style>
 <script>(function(){try{var t=localStorage.getItem("golporeel-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})();</script>
 </head>
@@ -527,7 +529,7 @@ html[data-theme="dark"] .mini-btn{background:#182B25;color:#F2E8CF}
   <section class="card faq" id="faq" style="margin-top:22px" aria-label="সাধারণ প্রশ্ন">
     <h3>সাধারণ প্রশ্ন</h3>
     <p class="sub">কেনার আগে যা যা জানতে চাও, সব এখানে।</p>
-    <details><summary>কীভাবে কিনব?</summary><p>উপরে অর্ডারের জায়গায় বিকাশ নম্বর দেওয়া আছে। ওই নম্বরে Send Money করে ৪৯৯ টাকা পাঠাও, তারপর ফর্মটা পূরণ করে লেখাটা কপি করে আমাদের Facebook পেজে মেসেজ পাঠাও। আমরা দেখে তোমাকে Pro কোড পাঠিয়ে দেব। কোডটা ওয়েবসাইটে বসালেই Pro চালু।</p></details>
+    <details><summary>কীভাবে কিনব?</summary><p>নিচের অর্ডার ফর্মটা পূরণ করে তৈরি লেখাটা কপি করে আমাদের Facebook পেজে মেসেজ পাঠাও — পেমেন্টের নম্বর মেসেজেই দেওয়া হবে। ৪৯৯ টাকা পাঠানোর পর তোমাকে Pro কোড দেওয়া হবে, কোডটা ওয়েবসাইটে বসালেই Pro চালু।</p></details>
     <details><summary>প্রতি মাসে কি টাকা লাগবে?</summary><p>না। একবার ৪৯৯ টাকা দিলেই সারা জীবন Pro চলবে। সব নতুন আপডেটও ফ্রি পাবে।</p></details>
     <details><summary>ভিডিওতে ভয়েস থাকবে তো?</summary><p>হ্যাঁ। "ভয়েসসহ ভিডিও নামাও" বোতামে চাপ দিলে চরিত্রদের বাংলা ভয়েস (ছেলে চরিত্র ছেলের গলায়, মেয়ে চরিত্র মেয়ের গলায়), গান আর বড় লেখাসহ ভিডিও নামবে। প্রথমবার ভয়েসের ফাইল নামতে একটু সময় লাগবে, পরেরবার থেকে তাড়াতাড়ি হবে।</p></details>
     <details><summary>ফোনে চলবে, নাকি কম্পিউটার লাগবে?</summary><p>দুইটাতেই চলবে। কোনো অ্যাপ নামাতে হবে না — ব্রাউজারে ওয়েবসাইট খুললেই হবে। Chrome ব্রাউজারে সবচেয়ে ভালো চলবে।</p></details>
